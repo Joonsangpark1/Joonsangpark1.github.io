@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joonsang Park</title>
+<meta name="claude:search" content="A personal academic homepage for an undergraduate robotics and cognitive science researcher. Visitors read a short bio, research interests, projects and contact details. It looks like an illustrated poster with a dark hero, an SVG of a robot eye looking at objects, and clean white sections below. Similar to a GitHub Pages researcher site or academic portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#15171c,#e9eaee);--mut:light-dark(#5b6070,#9aa0ae);--line:light-dark(#e4e5ea,#262a33);--dark:#14161c;--coral:#ff5a3c;--soft:light-dark(#f4f2ef,#171a20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+a{color:inherit;text-decoration-color:var(--coral);text-underline-offset:3px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.note{font-size:13px;color:var(--mut)}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--dark);color:#fff;padding:12px max(5vw,16px);display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto}
+nav a{color:#d6d8de;text-decoration:none;font-size:15px;padding:8px 0}
+nav a:hover,nav a:focus-visible{color:#fff;outline:none;text-decoration:underline}
+.hero{background:var(--dark);color:#f1f2f5;padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero .ko{font-family:"Noto Sans KR",sans-serif;color:#9aa0ae;font-size:20px;margin:8px 0 22px}
+.hero p{color:#c9ccd4;max-width:56ch}
+.q{border-left:3px solid var(--coral);padding:6px 0 6px 16px;margin:24px 0;color:#fff;font-size:19px;font-family:"Space Grotesk",sans-serif}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #3a3f4b;border-radius:999px;color:#fff;text-decoration:none;font-size:15px}
+.links a:first-child{background:var(--coral);border-color:var(--coral)}
+.links a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:520px;margin:0 auto}}
+</style>
+<nav aria-label="Main">
+  <b>Joonsang Park</b>
+  <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav>
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Joonsang Park</h1>
+      <div class="ko">박준상</div>
+      <p>Undergraduate in Software at Sungkyunkwan University (SKKU), with electrical engineering coursework. I build robots that learn, and I study how minds come to understand the world.</p>
+      <div class="q">How does an agent decide where to look in order to understand?</div>
+      <div class="links">
+        <a href="#contact">Contact</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research interests</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 560 440" role="img" aria-label="Illustration of a robotic eye on a jointed neck, gazing at a cube, a sphere and a flower on a table">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2130"/><stop offset="1" stop-color="#14161c"/></linearGradient>
+        <linearGradient id="cone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></linearGradient>
+        <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ebf0"/><stop offset="1" stop-color="#9ca2b0"/></linearGradient>
+      </defs>
+      <rect width="560" height="440" rx="18" fill="url(#sky)"/>
+      <g stroke="#262a36" stroke-width="1">
+        <path d="M0 100H560M0 180H560M0 260H560M120 0V440M240 0V440M360 0V440M480 0V440" opacity=".7"/>
+      </g>
+      <path d="M0 330 L560 330 L560 440 L0 440Z" fill="#1f2330"/>
+      <path d="M0 330 L560 330" stroke="#3a3f4f" stroke-width="2"/>
+      <path d="M182 168 L470 262 L470 318 L330 318Z" fill="url(#cone)"/>
+      <rect x="60" y="318" width="70" height="14" rx="3" fill="#2c3140"/>
+      <path d="M95 318 L95 250 L150 200" fill="none" stroke="#4a5063" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95 318 L95 250 L150 200" fill="none" stroke="#6b7287" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="95" cy="250" r="12" fill="#2c3140" stroke="#8a91a5" stroke-width="2"/>
+      <circle cx="150" cy="200" r="11" fill="#2c3140" stroke="#8a91a5" stroke-width="2"/>
+      <g transform="rotate(18 176 170)">
+        <rect x="148" y="146" width="72" height="48" rx="10" fill="url(#metal)"/>
+        <rect x="148" y="176" width="72" height="18" rx="6" fill="#7d8496" opacity=".55"/>
+        <circle cx="200" cy="170" r="17" fill="#14161c"/>
+        <circle cx="200" cy="170" r="10" fill="#ff5a3c"/>
+        <circle cx="196" cy="166" r="3.5" fill="#fff"/>
+      </g>
+      <ellipse cx="360" cy="332" rx="40" ry="6" fill="#0f1116" opacity=".7"/>
+      <path d="M330 282 L366 270 L394 286 L394 324 L358 336 L330 320Z" fill="#3b82f6"/>
+      <path d="M330 282 L358 294 L358 336 L330 320Z" fill="#2459b8"/>
+      <path d="M330 282 L366 270 L394 286 L358 294Z" fill="#7fb0ff"/>
+      <ellipse cx="450" cy="332" rx="30" ry="5" fill="#0f1116" opacity=".7"/>
+      <circle cx="448" cy="304" r="26" fill="#f5c84b"/>
+      <path d="M430 318 A26 26 0 0 0 474 304 A26 26 0 0 1 430 318Z" fill="#c99a20"/>
+      <circle cx="440" cy="295" r="7" fill="#fff3c4" opacity=".8"/>
+      <path d="M262 330 C262 300 268 270 274 240" stroke="#3d8b5a" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M266 292 C254 286 248 276 250 268 C260 270 266 280 266 292Z" fill="#3d8b5a"/>
+      <g transform="translate(274 232)">
+        <circle r="7" fill="#ffd166"/>
+        <g fill="#ff8fab"><ellipse cx="0" cy="-15" rx="7" ry="10"/><ellipse cx="0" cy="15" rx="7" ry="10"/><ellipse cx="-15" cy="0" rx="10" ry="7"/><ellipse cx="15" cy="0" rx="10" ry="7"/></g>
+        <circle r="7" fill="#ffd166"/>
+      </g>
+      <path d="M250 336 h48 l-6 -10 h-36z" fill="#2c3140"/>
+      <circle cx="420" cy="290" r="34" fill="none" stroke="#ff5a3c" stroke-width="2" stroke-dasharray="5 5"/>
+      <g font-family="Space Grotesk, sans-serif" font-size="14" fill="#c9ccd4">
+        <text x="40" y="374">active camera</text>
+        <text x="300" y="374">objects to understand</text>
+        <text x="380" y="242" fill="#ff8a70">fixation</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:66ch}
+.facts{background:var(--soft);border-radius:14px;padding:22px;display:grid;gap:14px;align-content:start}
+.facts div{display:grid;gap:2px}
+.facts span{font-size:13px;color:var(--mut)}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About</h2>
+      <p>I am an undergraduate majoring in Software at Sungkyunkwan University, also taking electrical engineering courses in signals, control and linear systems. My background is in C/C++ and mechanics; I came to machine learning through robots.</p>
+      <p>What I most want to understand is the difference between an agent that merely fits patterns and one that understands: how perception, action and analogy let a mind compress the world into something it can reason with. I approach this from both sides, building embodied learning systems and reading computational cognitive science.</p>
+      <p>I am working toward graduate study in computational cognitive science and brain-inspired robotics.</p>
+    </div>
+    <div class="facts">
+      <div><span>Education</span>B.S. Software, Sungkyunkwan University, expected 2028</div>
+      <div><span>Research</span>Undergraduate Research Program, BEAR Lab (Bioinspired Embodied AI and Robotics), SKKU</div>
+      <div><span>Interests</span>Active perception, world models, analogical reasoning, evolutionary robotics</div>
+      <div><span>Location</span>Suwon, Korea</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.research{background:var(--dark);color:#f1f2f5}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:2px;background:#2a2f3b;border-radius:14px;overflow:hidden}
+.rgrid article{background:#181b23;padding:24px}
+.rgrid h3{font-size:21px;margin-bottom:10px;color:#fff}
+.rgrid p{margin:0;color:#b9bdc8;font-size:15.5px}
+.rgrid i{font-style:normal;color:var(--coral);font-family:"Space Grotesk",sans-serif;font-size:14px;display:block;margin-top:14px}
+</style>
+<section class="research band" id="research">
+  <div class="wrap">
+    <h2>Research interests</h2>
+    <div class="rgrid" id="rgrid"></div>
+  </div>
+</section>
+
+<style>
+.plist{display:grid;gap:0;border-top:1px solid var(--line)}
+.proj{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:8px 28px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
+.proj h3{font-size:20px}
+.proj p{margin:0;color:var(--mut);max-width:70ch}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--soft)}
+.st{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;white-space:nowrap;border:1px solid var(--line)}
+.st.on{background:var(--coral);color:#fff;border-color:var(--coral)}
+@media(max-width:720px){.proj{grid-template-columns:minmax(0,1fr)}.proj .st{justify-self:start}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="plist" id="plist"></div>
+  </div>
+</section>
+
+<style>
+.exp{background:var(--soft)}
+.tl{display:grid;gap:0}
+.tl div{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl b{font-family:"Space Grotesk",sans-serif;color:var(--coral)}
+.tl p{margin:2px 0 0;color:var(--mut)}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.skills{display:grid;gap:14px}
+.skills div span{display:block;font-size:13px;color:var(--mut)}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.tl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="exp band" id="experience">
+  <div class="wrap cols">
+    <div>
+      <h2>Experience</h2>
+      <div class="tl" id="tl"></div>
+    </div>
+    <div>
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><span>Languages</span>C, C++, Python, R</div>
+        <div><span>Learning</span>PyTorch, reinforcement learning (PPO, HIL-SERL), VLA (SmolVLA), CatBoost, Optuna</div>
+        <div><span>Robotics</span>LeRobot, ROS2 and Nav2, MuJoCo, forward and inverse kinematics</div>
+        <div><span>Systems</span>Linux GPU workstation, ESP32 and FreeRTOS, Neo4j, LangGraph</div>
+        <div><span>Math</span>Linear algebra, probability and statistics, signals and systems</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pub p{max-width:66ch;color:var(--mut);margin:0}
+</style>
+<section class="band pub" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p>None yet. Work from the BEAR Lab undergraduate research program and the active-vision project will be listed here.</p>
+  </div>
+</section>
+
+<style>
+footer{background:var(--dark);color:#d6d8de}
+footer h2{color:#fff}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.ct div{border-top:1px solid #333846;padding-top:12px}
+.ct span{display:block;font-size:13px;color:#9aa0ae}
+footer .note{color:#8a90a0;margin-top:32px}
+</style>
+<footer class="band" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="ct">
+      <div><span>Email</span>Add your email</div>
+      <div><span>GitHub</span>Add your GitHub link</div>
+      <div><span>Lab</span>BEAR Lab, Sungkyunkwan University</div>
+      <div><span>Writing</span>Add your Brunch link</div>
+    </div>
+    <p class="note">Last updated December 2026</p>
+  </div>
+</footer>
+
+<script>
+{
+const R=[
+ ["Active perception","Agents that move their own sensors. I am designing a human-like active camera with a waist, neck and legs, and a binocular versus monocular comparison to test whether a policy really estimates depth.","Planned for winter 2027"],
+ ["Understanding and analogy","What separates understanding from pattern observation. I draw on structure mapping, Hofstadter and understanding-as-compression, and look to interpretability as a way to test these ideas.","Long-term question"],
+ ["World models","Learning a model of the world and acting inside imagination, following RSSM, Director and DreamerV3.","Reading and reimplementing"],
+ ["Evolutionary and embodied robotics","Using evolutionary algorithms to design and control robots, through the BEAR Lab undergraduate research program.","Starting 2027"]
+];
+document.getElementById('rgrid').innerHTML=R.map(r=>`<article><h3>${r[0]}</h3><p>${r[1]}</p><i>${r[2]}</i></article>`).join('');
+
+const P=[
+ ["Robotic flower arranging","SO-101 arm with one camera: SmolVLA to approach a flower, then reinforcement learning (HIL-SERL) for precise grasping. Data collection is done; improving VLA generalization.",["SO-101","SmolVLA","HIL-SERL"],"In progress",1],
+ ["Pick or push","Hierarchical RL that decides between picking and pushing depending on the desk layout, with separate sub-policies, toward an end-to-end policy. Course project in simulation.",["Hierarchical RL","SO101-Nexus"],"In progress",1],
+ ["Hotel towel loading robot","BEAR Lab undergraduate research team: a robot that loads stacked towels onto a delivery robot, built simulation first.",["Evolutionary algorithms","Simulation"],"Starting",1],
+ ["LIMO curriculum learning","Teacher (MLP with PPO) to student (Mamba state-space model, behaviour cloning then RL) for a mobile robot, with ROS2, Nav2 and sim-to-real.",["ROS2","PPO","Mamba"],"Design",0],
+ ["Quadruped locomotion","PPO locomotion for a Unitree Go1 in MuJoCo.",["MuJoCo","PPO"],"Project",0],
+ ["xCTRL","Pitch control prediction for KBO baseball in LG Aimers: CatBoost and TabM ensemble, season-wise walk-forward validation, empirical Bayes features.",["CatBoost","TabM","Optuna"],"Competition",0],
+ ["LivingCare","Eldercare smart-home AI: LangGraph manager and worker agents over a Neo4j SAREF ontology, with tiered governance of LLM reasoning.",["LangGraph","Neo4j"],"Project",0],
+ ["Embedded obstacle detection","Hackathon robot on an ESP32-S3 with FOMO object detection and dual-core FreeRTOS.",["ESP32","FreeRTOS"],"Hackathon",0]
+];
+document.getElementById('plist').innerHTML=P.map(p=>`<div class="proj"><h3>${p[0]}</h3><div><p>${p[1]}</p><div class="tags">${p[2].map(t=>`<span>${t}</span>`).join('')}</div></div><span class="st${p[4]?' on':''}">${p[3]}</span></div>`).join('');
+
+const T=[
+ ["2027","BEAR Lab, SKKU","Undergraduate Research Program: towel loading robot with evolutionary methods"],
+ ["2026","Robotics club, SO-101 team","Leading a five-person team across mechanical, electrical and software engineering"],
+ ["2026","Hyundai Mobis robotics contest","Gripper design team"],
+ ["2026","LG Aimers","Pitch control prediction (xCTRL)"],
+ ["Earlier","AI and robotics lab","Undergraduate member"]
+];
+document.getElementById('tl').innerHTML=T.map(t=>`<div><b>${t[0]}</b><span><strong>${t[1]}</strong><p>${t[2]}</p></span></div>`).join('');
+}
+</script>
+</body>
+</html>
